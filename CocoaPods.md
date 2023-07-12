@@ -34,6 +34,8 @@
 
 <h3>PROJ-include</h3>
 
+[CocoaPod Specs](https://github.com/CocoaPods/Specs/tree/master/Specs/6/9/7/PROJ-include)
+
 lint locally:
 
 `pod lib lint PROJ-include.podspec`
@@ -47,6 +49,8 @@ deploy to trunk:
 `pod trunk push PROJ-include.podspec`
 
 <h3>PROJ</h3>
+
+[CocoaPod Specs](https://github.com/CocoaPods/Specs/tree/master/Specs/d/d/7/PROJ)
 
 lint locally:
 
