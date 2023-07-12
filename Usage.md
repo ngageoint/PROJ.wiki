@@ -1,0 +1,21 @@
+<h2>Pull from CocoaPods</h2>
+
+`pod 'PROJ', '~> 9.2.1.4'`
+
+<h2>Xcode Setup</h2>
+
+Add `libc++.tbd` and `libsqlite3.tbd` to project target `Frameworks and Libraries`
+
+![Xcode](https://github.com/ngageoint/PROJ/assets/11667761/24f52ef5-3589-4979-87aa-ec26351972e5)
+
+<h2>Import</h2>
+
+`#import "proj.h"`
+
+<h2>Database</h2>
+
+[Copy Database](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42) from Pod to Current Directory
+
+<h2>Example</h2>
+
+[projections-ios](https://github.com/ngageoint/projections-ios/tree/PROJ) library
