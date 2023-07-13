@@ -29,6 +29,9 @@
   * update version
 * [PROJ.podspec](https://github.com/ngageoint/PROJ/blob/9.2.1.4/PROJ.podspec) - Custom Podspec to release the PROJ Pod
   * update version and PROJ-include dependency version
+* Currently have to flatten the source by removing all sub directories from include statements
+  * e.g. `#include "proj/util.hpp"` -> `#include "util.hpp"`
+* Remove `/src/proj_config.h` from `.gitignore` so it can be committed
 
 <h2>Build & Deploy</h2>
 
