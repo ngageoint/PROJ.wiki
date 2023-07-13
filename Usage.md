@@ -8,13 +8,21 @@ Add `libc++.tbd` and `libsqlite3.tbd` to project target `Frameworks and Librarie
 
 ![Xcode](https://github.com/ngageoint/PROJ/assets/11667761/24f52ef5-3589-4979-87aa-ec26351972e5)
 
+<h2>Database</h2>
+
+PROJ [proj.db](https://proj.org/en/9.2/resource_files.html#proj-db) - [search paths](https://proj.org/en/9.2/faq.html#why-am-i-getting-the-error-cannot-find-proj-db)
+
+[Copy Database](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42) from Pod to Current Directory
+
 <h2>Import</h2>
 
 `#import "proj.h"`
 
-<h2>Database</h2>
+<h2>Documentation</h2>
 
-[Copy Database](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42) from Pod to Current Directory
+[Quick start](https://proj.org/en/9.2/development/quickstart.html)
+
+[Functions](https://proj.org/en/9.2/development/reference/functions.html)
 
 <h2>Example</h2>
 
