@@ -11,17 +11,18 @@
 * Sync the fork with [OSGeo/PROJ](https://github.com/OSGeo/PROJ)
 * Go to the desired [release](https://github.com/OSGeo/PROJ/releases) tag
 * Create a new branch on the fork from the release tag commit
+  * `branch_name` potentially as `x.x.x_release` to be used for `x.x.x` release/tag and `x.x.x.x` patch releases/tags as needed
   * `git branch branch_name <commit-hash>`
   * `git push origin branch_name`
 * Update the branch with additional [files and changes](#files-and-changes)
 * Test using `lint` locally (starting with PROJ-include)
-* Create a [release](https://github.com/ngageoint/PROJ/releases) to match the PROJ release (x.x.x or x.x.x.x for patch releases)
+* Create a [release](https://github.com/ngageoint/PROJ/releases) to match the PROJ release (`x.x.x` or `x.x.x.x` for patch releases)
 * Test using `lint spec`
 * Deploy to trunk
 
 <h3>Files and Changes</h3>
 
-[Changes For CocoaPods](https://github.com/ngageoint/PROJ/compare/9.2.1...9.2.1.4)
+[Changes For CocoaPods](https://github.com/ngageoint/PROJ/compare/9.2.1...9.2.1.4) on the new branch
 
 * [src/proj_config.h](https://github.com/ngageoint/PROJ/blob/9.2.1.4/src/proj_config.h) - [PROJ](#proj) generated file
 * [proj.db](https://github.com/ngageoint/PROJ/blob/9.2.1.4/proj.db) - [PROJ](#proj) generated database
