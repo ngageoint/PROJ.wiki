@@ -2,6 +2,16 @@
 
 `pod 'PROJ', '~> 9.2.1.4'`
 
+<h3>Module Headers</h3>
+
+If you use `use_modular_headers!` in your Podfile, you may need to disable modular headers for PROJ.
+
+`pod 'PROJ', '~> 9.2.1.4', :modular_headers => false`
+
+Or when the dependency is inherited from another Pod:
+
+`pod 'PROJ', :modular_headers => false`
+
 <h2>Xcode Setup</h2>
 
 Add `libc++.tbd` and `libsqlite3.tbd` to project target `Frameworks and Libraries`
