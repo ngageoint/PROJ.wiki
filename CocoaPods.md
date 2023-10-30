@@ -22,13 +22,13 @@
 
 <h3>Files and Changes</h3>
 
-[Changes For CocoaPods](https://github.com/ngageoint/PROJ/compare/9.2.1...9.2.1.4) on the new branch
+[Changes For CocoaPods](https://github.com/ngageoint/PROJ/compare/08f394e...9.3.0) on the new branch
 
-* [src/proj_config.h](https://github.com/ngageoint/PROJ/blob/9.2.1.4/src/proj_config.h) - [PROJ](#proj) generated file
-* [proj.db](https://github.com/ngageoint/PROJ/blob/9.2.1.4/proj.db) - [PROJ](#proj) generated database
-* [PROJ-include.podspec](https://github.com/ngageoint/PROJ/blob/9.2.1.4/PROJ-include.podspec) - Custom Podspec to release the PROJ-include Pod
+* [src/proj_config.h](https://github.com/ngageoint/PROJ/blob/9.3.0/src/proj_config.h) - [PROJ](#proj) generated file
+* [proj.db](https://github.com/ngageoint/PROJ/blob/9.3.0/proj.db) - [PROJ](#proj) generated database
+* [PROJ-include.podspec](https://github.com/ngageoint/PROJ/blob/9.3.0/PROJ-include.podspec) - Custom Podspec to release the PROJ-include Pod
   * update version
-* [PROJ.podspec](https://github.com/ngageoint/PROJ/blob/9.2.1.4/PROJ.podspec) - Custom Podspec to release the PROJ Pod
+* [PROJ.podspec](https://github.com/ngageoint/PROJ/blob/9.3.0/PROJ.podspec) - Custom Podspec to release the PROJ Pod
   * update version and PROJ-include dependency version
 * Currently have to flatten the source by removing all sub directories from include statements
   * e.g. `#include "proj/util.hpp"` -> `#include "util.hpp"`
