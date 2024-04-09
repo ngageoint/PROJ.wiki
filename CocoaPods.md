@@ -72,12 +72,12 @@ deploy to trunk:
 
 CocoaPods version of PROJ built with LibTiff by [Alex Bejan](https://github.com/alexbejann)
 
-PROJ:
-* https://github.com/alexbejann/PROJ
-* https://github.com/alexbejann/PROJ/releases
-* https://github.com/alexbejann/PROJ/wiki/CocoaPods
+[PROJ](https://github.com/alexbejann/PROJ)
+* [Releases](https://github.com/alexbejann/PROJ/releases)
+* [Wiki](https://github.com/alexbejann/PROJ/wiki/CocoaPods)
+* [CocoaPod Specs](https://github.com/CocoaPods/Specs/tree/master/Specs/d/2/0/PROJ-LibTIFF)
 
-LibTIFF:
-* https://github.com/alexbejann/libtiff
-* https://github.com/alexbejann/libtiff/releases
-* https://github.com/alexbejann/libtiff/wiki/CocoaPods
+[LibTIFF](https://github.com/alexbejann/libtiff)
+* [Releases](https://github.com/alexbejann/libtiff/releases)
+* [Wiki](https://github.com/alexbejann/libtiff/wiki/CocoaPods)
+* [CocoaPod Specs](https://github.com/CocoaPods/Specs/tree/master/Specs/1/9/2/libtiff)
