@@ -67,3 +67,17 @@ lint release:
 deploy to trunk:
 
 `pod trunk push PROJ.podspec --use-libraries --allow-warnings`
+
+<h2>PROJ-LibTIFF</h2>
+
+CocoaPods version of PROJ built with LibTiff by [Alex Bejan](https://github.com/alexbejann)
+
+PROJ:
+* https://github.com/alexbejann/PROJ
+* https://github.com/alexbejann/PROJ/releases
+* https://github.com/alexbejann/PROJ/wiki/CocoaPods
+
+LibTIFF:
+* https://github.com/alexbejann/libtiff
+* https://github.com/alexbejann/libtiff/releases
+* https://github.com/alexbejann/libtiff/wiki/CocoaPods
