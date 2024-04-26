@@ -16,7 +16,7 @@ Or when the dependency is inherited from another Pod:
 
 Add `libc++.tbd` and `libsqlite3.tbd` to project target `Frameworks and Libraries`
 
-**Note**: When using PROJ through another library that uses PROJ such as [proj-ios](https://github.com/ngageoint/projections-ios), the files [should be included already](https://github.com/ngageoint/projections-ios/blob/9d2d0aeff2f89304b693bc1fd8423ad4105097d3/proj-ios.podspec#L22).
+**Note**: When using PROJ through another library such as [proj-ios](https://github.com/ngageoint/projections-ios), the files [should be included already](https://github.com/ngageoint/projections-ios/blob/9d2d0aeff2f89304b693bc1fd8423ad4105097d3/proj-ios.podspec#L22).
 
 ![Xcode](https://github.com/ngageoint/PROJ/assets/11667761/24f52ef5-3589-4979-87aa-ec26351972e5)
 
